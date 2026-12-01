@@ -1,0 +1,12 @@
+{
+  "requests": 200,
+  "total_time_sec": 2.674,
+  "throughput_req_per_sec": 74.79,
+  "latency_ms": {
+    "p50": 10.731,
+    "p95": 24.832,
+    "p99": 26.64,
+    "mean": 13.37,
+    "max": 47.922
+  }
+}

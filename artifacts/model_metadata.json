@@ -1,0 +1,18 @@
+{
+  "production_model": "hist_gradient_boosting",
+  "decision_threshold": 0.5,
+  "validation_metrics": {
+    "baseline_logreg": {
+      "val_pr_auc": 0.6315,
+      "val_roc_auc": 0.8448,
+      "val_f1_macro": 0.7443,
+      "optimal_threshold": 0.72
+    },
+    "hist_gradient_boosting": {
+      "val_pr_auc": 0.6316,
+      "val_roc_auc": 0.833,
+      "val_f1_macro": 0.7267,
+      "optimal_threshold": 0.5
+    }
+  }
+}

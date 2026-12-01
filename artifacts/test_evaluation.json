@@ -1,0 +1,32 @@
+{
+  "test_results": [
+    {
+      "model": "baseline_logreg",
+      "threshold": 0.72,
+      "pr_auc": 0.6588,
+      "roc_auc": 0.8447,
+      "f1_macro": 0.7364,
+      "precision_churn": 0.6681,
+      "recall_churn": 0.5445,
+      "tn": 700,
+      "fp": 76,
+      "fn": 128,
+      "tp": 153,
+      "estimated_business_cost_usd": 67800
+    },
+    {
+      "model": "hist_gradient_boosting",
+      "threshold": 0.5,
+      "pr_auc": 0.6418,
+      "roc_auc": 0.8221,
+      "f1_macro": 0.7143,
+      "precision_churn": 0.5326,
+      "recall_churn": 0.6975,
+      "tn": 604,
+      "fp": 172,
+      "fn": 85,
+      "tp": 196,
+      "estimated_business_cost_usd": 51100
+    }
+  ]
+}
